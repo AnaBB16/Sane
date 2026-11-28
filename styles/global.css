@@ -1,0 +1,19 @@
+* {
+  padding: 0px;
+  margin: 0px;
+  border: none;
+  box-sizing: border-box;
+}
+
+:root {
+  --branco: #fff2f2;
+  --branco-puro: #ffffff;
+  --preto: #000000;
+  --roxo: #3c2f5b;
+  --lilas: #a487bf;
+  --verde-claro: #50bfac;
+  --verde-escuro: #015150;
+  --verde-dark: #0b2d2f;
+  --glook: "Gloock", serif;
+  --inter: "Inter", sans-serif;
+}
