@@ -23,3 +23,11 @@ btnCadastro.addEventListener("click", () => {
 btnPsicologo.addEventListener("click", () => {
   window.location.href = "";
 });
+
+// Section dois
+
+const btnSaibaMais = document.querySelector("#saiba_mais");
+
+btnSaibaMais.addEventListener("click", () => {
+  window.location.href = "";
+});

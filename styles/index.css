@@ -190,3 +190,129 @@ header {
   width: 70%;
   height: auto;
 }
+
+/* Sectio dois */
+
+.section_dois {
+  position: relative;
+  width: 100%;
+  height: 1100px;
+  top: -30px;
+  background-image: url(../images/Section_dois_fundo.svg);
+  background-size: cover;
+}
+
+#flor {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 80%;
+  z-index: 0;
+}
+
+/* container_section_dois */
+
+.container_section_dois {
+  position: relative;
+  top: 10%;
+  width: 80%;
+  height: 900px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-evenly;
+}
+
+.container_section_dois h2 {
+  font-family: var(--glook);
+  color: var(--verde-dark);
+  font-weight: 200;
+  font-size: 2.5rem;
+  text-align: center;
+}
+
+/* Divs - container */
+
+.container_divs {
+  width: 80%;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  align-items: center;
+  gap: 60px;
+}
+
+.beneficios {
+  position: relative;
+  width: 60%;
+  height: 90px;
+  border-radius: 50px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: var(--inter);
+  font-weight: bold;
+  font-size: 1.2rem;
+}
+
+.beneficios:hover {
+  box-shadow: 0px 6px #00000045;
+  transform: scale(1.02);
+  transition: all 0.2s ease-in-out;
+}
+
+#beneficio1 {
+  background-color: var(--branco);
+  color: var(--verde-escuro);
+}
+
+#beneficio2 {
+  background-color: var(--verde-escuro);
+  color: var(--branco);
+}
+#beneficio3 {
+  background-color: #95dcd0;
+  color: var(--verde-escuro);
+}
+
+/* text_btn */
+
+.text_btn {
+  position: relative;
+  width: 80%;
+  height: 200px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+  align-items: center;
+}
+
+.text_btn h3 {
+  font-family: var(--inter);
+  font-weight: bold;
+  color: var(--verde-dark);
+  font-size: 1.6rem;
+  text-align: center;
+}
+
+.text_btn span {
+  color: var(--branco-puro);
+}
+
+.text_btn button {
+  width: 220px;
+  height: 60px;
+  border-radius: 30px;
+  font-family: var(--inter);
+  font-weight: bold;
+  font-size: 1rem;
+}
+
+.text_btn button:hover {
+  cursor: pointer;
+  background-color: var(--verde-dark);
+  color: var(--branco);
+  transition: all 0.2s ease-in-out;
+}
