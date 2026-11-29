@@ -1,14 +1,19 @@
 // Header
 const logo_container = document.querySelector(".logo_container");
 const inicio = document.querySelector("#inicio");
+const btnEntre = document.querySelector("#entre");
 
 logo_container.addEventListener("click", () => {
-  window.scrollTo({ top: 0, behavior: "smooth" });
+  window.scrollTo({ top: 0 });
 });
 
 inicio.addEventListener("click", (evento) => {
   evento.preventDefault();
-  window.scrollTo({ top: 0, behavior: "smooth" });
+  window.scrollTo({ top: 0 });
+});
+
+btnEntre.addEventListener("click", () => {
+  window.open("", "_blank", "noopener");
 });
 
 // Section um

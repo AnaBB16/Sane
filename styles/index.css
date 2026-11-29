@@ -70,6 +70,13 @@ header {
   text-decoration: none;
 }
 
+.nav_container li {
+  font-family: var(--inter);
+  font-size: 1.2rem;
+  color: var(--preto);
+  text-decoration: none;
+}
+
 .nav_container button {
   width: 120px;
   height: 40px;
@@ -324,6 +331,8 @@ header {
   width: 100%;
   height: 800px;
   display: flex;
+  margin-bottom: 2%;
+  scroll-margin-top: 80px;
 }
 
 /* div info */
@@ -389,13 +398,13 @@ header {
   font-size: 1.2rem;
 }
 
-.missao:hover,
+/* .missao:hover,
 .visao:hover {
   box-shadow: 0px 6px var(--roxo);
   border: 2px solid var(--roxo);
   transform: scale(1.02);
   transition: all 0.2s ease-in-out;
-}
+} */
 
 /* Image container */
 
@@ -412,4 +421,85 @@ header {
   width: 80%;
 }
 
-/*  */
+/* Section quatro */
+
+.section_quatro {
+  position: relative;
+  width: 100%;
+  height: 160vh;
+  background-image: url(../images/image_section_quatro.svg);
+  background-size: cover;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 5%;
+}
+
+.valores {
+  position: absolute;
+  width: 20%;
+  top: 10%;
+  left: 10%;
+  height: auto;
+}
+
+.valores h2,
+.valores h3 {
+  font-family: var(--glook);
+  font-weight: 400;
+  color: var(--verde-claro);
+}
+
+.valores h2 {
+  font-size: 3.6rem;
+}
+
+.valores h3 {
+  font-size: 4.5rem;
+}
+
+.valor1,
+.valor2,
+.valor3 {
+  width: 40%;
+  height: 200px;
+  background-color: #088f86;
+  border-radius: 20px;
+  display: flex;
+}
+
+.image_valor {
+  width: 30%;
+  height: 200px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.text_valor {
+  width: 70%;
+  height: 200px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10%;
+  padding: 1rem;
+}
+
+.text_valor h4 {
+  font-family: var(--inter);
+  font-weight: bold;
+  color: var(--branco-puro);
+  font-size: 1.2rem;
+  text-align: center;
+}
+
+.text_valor p {
+  font-family: var(--inter);
+  font-weight: 400;
+  color: var(--branco-puro);
+  font-size: 1rem;
+  text-align: center;
+}
