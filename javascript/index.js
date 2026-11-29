@@ -17,11 +17,11 @@ const btnCadastro = document.querySelector("#cadastro");
 const btnPsicologo = document.querySelector("#psicologo");
 
 btnCadastro.addEventListener("click", () => {
-  window.location.href = "";
+  window.open("", "_blank", "noopener");
 });
 
 btnPsicologo.addEventListener("click", () => {
-  window.location.href = "";
+  window.open("", "_blank", "noopener");
 });
 
 // Section dois
@@ -29,5 +29,5 @@ btnPsicologo.addEventListener("click", () => {
 const btnSaibaMais = document.querySelector("#saiba_mais");
 
 btnSaibaMais.addEventListener("click", () => {
-  window.location.href = "";
+  window.open("", "_blank", "noopener");
 });
