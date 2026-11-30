@@ -1,19 +1,54 @@
 <!doctype html>
-<html lang="pt-br">
+<html lang="pt-BR">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Sanê+ Paciente</title>
+    <link rel="stylesheet" href="style.css" />
   </head>
   <body>
-    <div>//colocar imagem</div>
+    <main class="tela-cadastro">
+      <!-- Colocar imagem -->
+      <div id="imagem">
+        <img src="Entre.png" alt="atendimento psicológico" />
+      </div>
 
-    <div>
-      <h1>Seu cuidado psicológico começa aqui</h1>
-      <p id="Nome">Nome Completo</p>
-      <p id="Data Nascimento">Data de Nascimento</p>
-      <p id="Email">E-mail</p>
-      <p id="Senha">Senha</p>
-    </div>
+      <!--formulário -->
+      <section class="coluna-formulario">
+        <div class="dados">
+          <h1 class="titulo">
+            Seu <strong>cuidado psicológico</strong> começa <u>aqui!</u>
+          </h1>
+
+          <div id="logosane">
+            <img src="sane.png" alt="logo" />
+          </div>
+
+          <form class="formulario">
+            <div class="cadastro">
+              <label for="nome">Nome completo:</label>
+              <input type="text" id="nome" name="nome" required />
+            </div>
+
+            <div class="cadastro">
+              <label for="nascimento">Data de Nascimento:</label>
+              <input type="date" id="nascimento" name="nascimento" required />
+            </div>
+
+            <div class="cadastro">
+              <label for="email">Email:</label>
+              <input type="email" id="email" name="email" required />
+            </div>
+
+            <div class="cadastro">
+              <label for="senha">Senha:</label>
+              <input type="password" id="senha" name="senha" required />
+            </div>
+
+            <button type="submit" class="botao-cadastrar">Cadastrar</button>
+          </form>
+        </div>
+      </section>
+    </main>
   </body>
 </html>
