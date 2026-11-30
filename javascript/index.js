@@ -36,3 +36,11 @@ const btnSaibaMais = document.querySelector("#saiba_mais");
 btnSaibaMais.addEventListener("click", () => {
   window.open("", "_blank", "noopener");
 });
+
+// Section cinco
+
+const btnComeceAgora = document.querySelector("#comece_agora");
+
+btnComeceAgora.addEventListener("click", () => {
+  window.open("", "_blank", "noopener");
+});
