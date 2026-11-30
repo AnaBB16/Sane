@@ -1,14 +1,8 @@
 // Header
 const logo_container = document.querySelector(".logo_container");
-const inicio = document.querySelector("#inicio");
 const btnEntre = document.querySelector("#entre");
 
 logo_container.addEventListener("click", () => {
-  window.scrollTo({ top: 0 });
-});
-
-inicio.addEventListener("click", (evento) => {
-  evento.preventDefault();
   window.scrollTo({ top: 0 });
 });
 
@@ -43,4 +37,12 @@ const btnComeceAgora = document.querySelector("#comece_agora");
 
 btnComeceAgora.addEventListener("click", () => {
   window.open("", "_blank", "noopener");
+});
+
+// Footer
+
+const logoFooter = document.querySelector(".footer_logo");
+
+logoFooter.addEventListener("click", () => {
+  window.scrollTo({ top: 0 });
 });
