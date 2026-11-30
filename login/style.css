@@ -1,0 +1,27 @@
+/* CONFIGURAÇÕES GERAIS */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "inter";
+}
+
+body {
+  width: 100%;
+  min-height: 100vh;
+  background: #f4f1f7;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* CONTAINER PRINCIPAL */
+.container {
+  width: 95%;
+  max-width: 1400px;
+  min-height: 90vh;
+  background: #ffffff;
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 8px 30px rgba(48, 29, 70, 0.12);
+}
