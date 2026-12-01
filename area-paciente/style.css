@@ -1,0 +1,232 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #50bfac;
+}
+
+/* CABEÇALHO */
+
+header {
+  background-color: white;
+  height: 75px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 0 30px;
+}
+
+.logo {
+  font-size: 30px;
+  color: #3c2f5b;
+  font-weight: bold;
+}
+
+.logo span {
+  color: #50bfac;
+}
+
+nav {
+  display: flex;
+  gap: 25px;
+}
+
+nav a {
+  text-decoration: none;
+  color: black;
+  font-size: 14px;
+}
+
+nav a:hover {
+  color: #50bfac;
+}
+
+.menu {
+  display: none;
+}
+
+/* CONTAINER */
+
+.container {
+  display: flex;
+  min-height: calc(100vh - 75px);
+}
+
+/* MENU LATERAL */
+
+.sidebar {
+  width: 230px;
+  background-color: #015150;
+
+  display: flex;
+  flex-direction: column;
+
+  padding: 30px 20px;
+  gap: 20px;
+}
+
+.sidebar a {
+  color: white;
+  text-decoration: none;
+  font-size: 15px;
+}
+
+.sidebar a:hover {
+  color: #50bfac;
+}
+
+/* CONTEÚDO PRINCIPAL */
+
+main {
+  flex: 1;
+  padding: 30px;
+}
+
+h1 {
+  color: white;
+  font-size: 25px;
+  margin-bottom: 20px;
+}
+
+.boas-vindas {
+  margin-bottom: 25px;
+  color: #003f3d;
+}
+
+.boas-vindas h2 {
+  font-size: 21px;
+  margin-bottom: 7px;
+}
+
+/* CARDS */
+
+.conteudo {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.card {
+  background-color: #b99ae9;
+  padding: 25px;
+  border-radius: 15px;
+  min-height: 140px;
+}
+
+.card h3 {
+  background-color: #50bfac;
+  padding: 12px;
+  border-radius: 20px;
+  text-align: center;
+  margin-bottom: 15px;
+  font-size: 15px;
+}
+
+.card p {
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+.introducao {
+  display: flex;
+  align-items: center;
+}
+
+/* GOOGLE CALENDAR */
+
+.agenda {
+  margin-top: 35px;
+  text-align: center;
+}
+
+.agenda h2 {
+  color: #003f3d;
+  margin-bottom: 10px;
+}
+
+.agenda p {
+  margin-bottom: 20px;
+}
+
+.calendario {
+  background-color: white;
+  padding: 10px;
+  border-radius: 10px;
+  max-width: 850px;
+  margin: auto;
+}
+
+.calendario iframe {
+  width: 100%;
+  min-height: 450px;
+}
+
+.botao {
+  display: inline-block;
+  background-color: #015150;
+  color: white;
+
+  padding: 12px 25px;
+  margin-top: 20px;
+
+  text-decoration: none;
+  border-radius: 20px;
+}
+
+.botao:hover {
+  background-color: #3c2f5b;
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 768px) {
+  header {
+    padding: 15px;
+  }
+
+  nav {
+    display: none;
+  }
+
+  .menu {
+    display: block;
+    background: none;
+    border: none;
+    font-size: 25px;
+  }
+
+  .container {
+    flex-direction: column;
+  }
+
+  .sidebar {
+    display: none;
+    width: 100%;
+  }
+
+  .sidebar.ativo {
+    display: flex;
+  }
+
+  main {
+    padding: 20px;
+  }
+
+  .conteudo {
+    grid-template-columns: 1fr;
+  }
+
+  .card {
+    min-height: auto;
+  }
+
+  .calendario iframe {
+    height: 500px;
+  }
+}
