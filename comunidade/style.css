@@ -1,12 +1,94 @@
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-}
+@import url(global.css);
+
 header {
+  position: sticky;
+  width: 100%;
+  height: 80px;
+  top: 0;
+  z-index: 10;
+  background-color: var(--branco-puro);
   display: flex;
+  align-items: center;
+  justify-content: center;
+  border-bottom: 1px solid var(--preto);
 }
 
-.logo {
-  width: 100px;
+.container_elements_header {
+  position: relative;
+  width: 95%;
+  height: 80px;
+  display: flex;
+  justify-content: space-between;
+}
+
+/* Logo */
+
+.logo_container {
+  position: relative;
+  width: 20%;
+  height: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.logo_container:hover {
+  cursor: pointer;
+}
+
+.logo_container img {
+  width: 90%;
+  height: auto;
+}
+
+/* Nav */
+
+.nav_container {
+  position: relative;
+  width: 50%;
+  height: 80px;
+}
+
+.nav_container nav {
+  width: 100%;
+  height: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+}
+
+.nav_container nav ul {
+  list-style: none;
+}
+
+.nav_container a {
+  font-family: var(--inter);
+  font-size: 1.2rem;
+  color: var(--preto);
+  text-decoration: none;
+}
+
+.nav_container li {
+  font-family: var(--inter);
+  font-size: 1.2rem;
+  color: var(--preto);
+  text-decoration: none;
+}
+
+.nav_container button {
+  width: 120px;
+  height: 40px;
+  background-color: var(--verde-claro);
+  border-radius: 20px;
+}
+
+.nav_container button a {
+  width: 100%;
+  height: 100%;
+}
+
+.nav_container button:hover {
+  cursor: pointer;
+  background-color: var(--lilas);
+  transition: 0.2s ease-in-out;
 }
