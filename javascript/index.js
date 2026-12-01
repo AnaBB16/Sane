@@ -28,7 +28,7 @@ btnPsicologo.addEventListener("click", () => {
 const btnSaibaMais = document.querySelector("#saiba_mais");
 
 btnSaibaMais.addEventListener("click", () => {
-  window.open("", "_blank", "noopener");
+  window.location.href = "planos/planos.html";
 });
 
 // Section cinco
@@ -36,7 +36,7 @@ btnSaibaMais.addEventListener("click", () => {
 const btnComeceAgora = document.querySelector("#comece_agora");
 
 btnComeceAgora.addEventListener("click", () => {
-  window.open("", "_blank", "noopener");
+  window.location.href = "planos/planos.html";
 });
 
 // Footer
