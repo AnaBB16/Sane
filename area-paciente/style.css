@@ -158,8 +158,13 @@ h1 {
   background-color: white;
   padding: 10px;
   border-radius: 10px;
-  max-width: 850px;
+  width: 80%;
+  height: auto;
   margin: auto;
+}
+
+.calendario img {
+  width: 100%;
 }
 
 .calendario iframe {
@@ -228,5 +233,9 @@ h1 {
 
   .calendario iframe {
     height: 500px;
+  }
+  .Agenda de consultas {
+    width: 8px;
+    height: 8px;
   }
 }
