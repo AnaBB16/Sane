@@ -7,34 +7,39 @@
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
+    <div class="container-imagem">
+      <img src="Entre.png" alt="" />
+    </div>
     <div class="container">
-      <div class="content first-content">
+      <div class="content">
         <div class="first-column">
-          <h1 class="title">Faça seu Log-in</h1>
-          <p class="description">Seja bem-vindo(a), continue aqui!</p>
-          <p>CUIDAR DA MENTE TAMBÉM É VIVER BEM</p>
-        </div>
-        <div class="user-type">
-          <label>
-            <input
-              type="radio"
-              name="tipo"
-              value="Sou Paciente"
-              checked
-            />Paciente
-          </label>
-
-          <label>
-            <input type="radio" name="tipo" value="Sou psicologo" />Psicologo
-          </label>
+          <div class="container-logo">
+            <img src="Logo SANE+.svg" alt="" />
+          </div>
         </div>
         <form class="form">
-          <p>Seu nome</p>
-          <input type="text" placeholder="Nome" />
-          <p>E-mail</p>
-          <input type="email" placeholder="E-mail" />
-          <p>Senha</p>
-          <input type="password" placeholder="Digite sua senha" />
+          <div class="email-container">
+            <label for="email">E-mail</label>
+            <input type="email" id="email" />
+          </div>
+          <div class="senha-container">
+            <label for="senha">Senha</label>
+            <input type="password" id="senha" />
+          </div>
+          <div class="user-type">
+            <label>
+              <input
+                type="radio"
+                name="tipo"
+                value="Sou Paciente"
+                checked
+              />Paciente
+            </label>
+
+            <label>
+              <input type="radio" name="tipo" value="Sou psicologo" />Psicologo
+            </label>
+          </div>
           <button class="btn" type="submit">Entrar</button>
         </form>
       </div>
