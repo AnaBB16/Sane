@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sané+ - Área do Paciente</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <header>
+      <img src="logo.svg" alt="logo sane" />
+      <div class="logo"><span></span></div>
+
+      <nav>
+        <a href="#">Início</a>
+        <a href="#">Sobre Nós</a>
+        <a href="#">Pacientes</a>
+        <a href="#">Profissionais</a>
+        <a href="#">Entre</a>
+      </nav>
+
+      <button class="menu" onclick="abrirMenu()">☰</button>
+    </header>
+
+    <div class="container">
+      <aside class="sidebar" id="sidebar">
+        <a href="#">⌂ Início</a>
+        <a href="#agenda">▦ Agenda</a>
+        <a href="#">♧ Pacientes</a>
+        <a href="#">▤ Relatórios</a>
+        <a href="#">↪ Sair</a>
+      </aside>
+
+      <main>
+        <img src="Logotipo branco Sanê+ com mandala 1.svg" alt="logo branca" />
+        <h1>Área Médica</h1>
+
+        <section class="boas-vindas">
+          <h2>Bem-Vindo(a) Do Paciente!</h2>
+          <p>Acompanhe sua rotina e seus atendimentos.</p>
+        </section>
+
+        <section class="conteudo">
+          <div class="card">
+            <h3>♧ Como Funciona:</h3>
+
+            <p>
+              Atendimento psicológico é um espaço seguro para você conversar, se
+              expressar e encontrar estratégias para lidar com seus desafios.
+            </p>
+          </div>
+
+          <div class="card">
+            <h3>Seus dados são seguros</h3>
+
+            <p>
+              Todas as informações são protegidas por sigilo profissional,
+              garantindo sua privacidade e confidencialidade.
+            </p>
+          </div>
+
+          <div class="card introducao">
+            <p>
+              Aqui você encontra todas as informações necessárias para iniciar
+              seu acompanhamento psicológico de forma segura, simples e
+              acolhedora.
+            </p>
+          </div>
+        </section>
+
+        <section class="agenda" id="agenda">
+          <h2>Minha Agenda</h2>
+
+          <p>Consulte seus horários e agende seu atendimento.</p>
+
+          <div class="calendario">
+            <!-- GOOGLE CALENDAR -->
+
+            <img src="Agenda de consultas.png" alt="agenda de consultas" />
+          </div>
+
+          <a class="botao" href="https://calendar.google.com/" target="_blank">
+            Abrir Google Agenda
+          </a>
+        </section>
+      </main>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
