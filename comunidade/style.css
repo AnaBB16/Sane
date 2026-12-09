@@ -1,0 +1,233 @@
+@import url(global.css);
+
+header {
+  position: sticky;
+  width: 100%;
+  height: 80px;
+  top: 0;
+  z-index: 10;
+  background-color: var(--branco-puro);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-bottom: 1px solid var(--preto);
+}
+
+.container_elements_header {
+  position: relative;
+  width: 95%;
+  height: 80px;
+  display: flex;
+  justify-content: space-between;
+}
+
+/* Logo */
+
+.logo_container {
+  position: relative;
+  width: 20%;
+  height: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.logo_container:hover {
+  cursor: pointer;
+}
+
+.logo_container img {
+  width: 90%;
+  height: auto;
+}
+
+/* Nav */
+
+.nav_container {
+  position: relative;
+  width: 50%;
+  height: 80px;
+}
+
+.nav_container nav {
+  width: 100%;
+  height: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+}
+
+.nav_container nav ul {
+  list-style: none;
+}
+
+.nav_container a {
+  font-family: var(--inter);
+  font-size: 1.2rem;
+  color: var(--preto);
+  text-decoration: none;
+}
+
+.nav_container li {
+  font-family: var(--inter);
+  font-size: 1.2rem;
+  color: var(--preto);
+  text-decoration: none;
+}
+
+.nav_container button {
+  width: 120px;
+  height: 40px;
+  background-color: var(--verde-claro);
+  border-radius: 20px;
+}
+
+.nav_container button a {
+  width: 100%;
+  height: 100%;
+}
+
+.nav_container button:hover {
+  cursor: pointer;
+  background-color: var(--lilas);
+  transition: 0.2s ease-in-out;
+}
+
+#div1 {
+  display: flex;
+  flex-direction: column;
+  padding: 0.7rem;
+  justify-content: space-around;
+  width: 100%;
+  height: 100%;
+  background-color: #015150;
+  color: #ffff;
+  text-align: center;
+}
+
+#div1 p {
+  color: #d0a851;
+  font-size: 1.17rem;
+}
+
+#container {
+  display: flex;
+  flex-direction: row;
+  height: auto;
+  gap: 5rem;
+}
+
+#div-dentro {
+  display: flex;
+  flex-direction: column;
+  padding-top: 1.5rem;
+  gap: 10px;
+  font-weight: 530;
+  font-size: 1.1rem;
+  width: 20%;
+  min-height: 600px;
+  background-color: #50bfac;
+  color: #0b2d2f;
+  text-align: center;
+}
+
+#div-dentro p:hover {
+  cursor: pointer;
+  text-decoration: underline;
+}
+
+#mural {
+  padding: 1rem;
+  width: 80%;
+  min-height: 600px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  font-weight: 600;
+  gap: 20px;
+}
+#mural h2 {
+  font-size: 1.8rem;
+}
+
+.icone {
+  width: 55px;
+  height: 55px;
+}
+
+#div1-mural {
+  display: flex;
+  flex-direction: row;
+  gap: 15px;
+  width: 60%;
+  height: 15%;
+  align-items: center;
+}
+
+#div1-mural p {
+  background-color: #d9d9d9;
+  border-radius: 40px;
+  width: 140%;
+  height: 50%;
+  padding: 0.7rem;
+}
+
+#div2-mural {
+  display: flex;
+  flex-direction: row;
+  gap: 20px;
+  background-color: #e2c5ff;
+  width: 70%;
+  height: 25%;
+  padding: 1rem;
+}
+
+#div2-mural p {
+  background-color: #fff2f2;
+  width: 120%;
+  height: 70%;
+  padding: 20px;
+  font-size: 1.1rem;
+  border-radius: 70px;
+  margin: 10px;
+}
+
+#div3-mural {
+  display: flex;
+  flex-direction: row;
+  gap: 20px;
+  background-color: #aaeadf;
+  width: 70%;
+  height: 25%;
+  padding: 1rem;
+}
+
+#div3-mural p {
+  background-color: #fff2f2;
+  width: 120%;
+  height: 75%;
+  padding: 20px;
+  font-size: 1rem;
+  border-radius: 70px;
+  margin: 10px;
+}
+
+#div4-mural {
+  display: flex;
+  flex-direction: row;
+  gap: 20px;
+  background-color: #ca91ff;
+  width: 70%;
+  height: 25%;
+  padding: 1rem;
+}
+
+#div4-mural p {
+  background-color: #fff2f2;
+  width: 120%;
+  height: 75%;
+  padding: 20px;
+  font-size: 1rem;
+  border-radius: 70px;
+  margin: 10px;
+}
