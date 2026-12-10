@@ -7,7 +7,7 @@ logo_container.addEventListener("click", () => {
 });
 
 btnEntre.addEventListener("click", () => {
-  window.open("", "_blank", "noopener");
+  window.open("login/login.html", "_blank", "noopener");
 });
 
 // Section um
@@ -16,11 +16,11 @@ const btnCadastro = document.querySelector("#cadastro");
 const btnPsicologo = document.querySelector("#psicologo");
 
 btnCadastro.addEventListener("click", () => {
-  window.open("", "_blank", "noopener");
+  window.open("cadastro/cadastro.html", "", "noopener");
 });
 
 btnPsicologo.addEventListener("click", () => {
-  window.open("", "_blank", "noopener");
+  window.open("psicologo/psicologo.html", "", "noopener");
 });
 
 // Section dois
