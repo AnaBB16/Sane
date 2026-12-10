@@ -36,7 +36,7 @@ btnSaibaMais.addEventListener("click", () => {
 const btnComeceAgora = document.querySelector("#comece_agora");
 
 btnComeceAgora.addEventListener("click", () => {
-  window.location.href = "planos/planos.html";
+  window.location.href = "cadastro/cadastro.html";
 });
 
 // Footer

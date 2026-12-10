@@ -24,7 +24,7 @@
             <img src="sane.png" alt="logo" />
           </div>
 
-          <form class="formulario">
+          <form id="cadastrar" class="formulario">
             <div class="cadastro">
               <label for="nome">Nome completo:</label>
               <input type="text" id="nome" name="nome" required />
@@ -68,6 +68,16 @@
     <script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
     <script>
       new window.VLibras.Widget("https://vlibras.gov.br/app");
+    </script>
+
+    <script>
+      const cadastrar = document.querySelector("#cadastrar");
+
+      cadastrar.addEventListener("submit", (evento) => {
+        evento.preventDefault();
+        alert("Cadastro realizado! Faça seu login para entrar na sua conta.");
+        window.location.href = "../login/login.html";
+      });
     </script>
   </body>
 </html>

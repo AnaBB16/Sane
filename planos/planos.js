@@ -16,17 +16,17 @@ const btnManter = document.querySelector("#btnManter");
 const btnAssinar = document.querySelector("#btnAssinar");
 const btnInfo = document.querySelector("#btnInfo");
 
-btnManter.addEventListener("click", () => {
-  window.open("", "_blank", "noopener");
-});
+// btnManter.addEventListener("click", () => {
+//   window.open("", "_blank", "noopener");
+// });
 
-btnAssinar.addEventListener("click", () => {
-  window.open("", "_blank", "noopener");
-});
+// btnAssinar.addEventListener("click", () => {
+//   window.open("", "_blank", "noopener");
+// });
 
-btnInfo.addEventListener("click", () => {
-  window.open("", "_blank", "noopener");
-});
+// btnInfo.addEventListener("click", () => {
+//   window.open("", "_blank", "noopener");
+// });
 
 // Footer
 

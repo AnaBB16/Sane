@@ -29,6 +29,7 @@
           <div class="user-type">
             <label>
               <input
+                id="paciente"
                 type="radio"
                 name="tipo"
                 value="Sou Paciente"
@@ -37,12 +38,15 @@
             </label>
 
             <label>
-              <input type="radio" name="tipo" value="Sou psicologo" />Psicologo
+              <input
+                id="psicologo"
+                type="radio"
+                name="tipo"
+                value="Sou psicologo"
+              />Psicologo
             </label>
           </div>
-          <button class="btn" type="submit" onClick="loginUsuario()">
-            Entrar
-          </button>
+          <button id="btnEnviar" class="btn" type="submit">Entrar</button>
         </form>
       </div>
     </div>

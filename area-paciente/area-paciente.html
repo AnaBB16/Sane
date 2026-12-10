@@ -8,7 +8,34 @@
   </head>
 
   <body>
-    <header>
+    <header id="header">
+      <div class="container_elements_header">
+        <div class="logo_container">
+          <img src="../images/logo_sane.svg" alt="Logo do projeto Sanê+" />
+        </div>
+        <div class="nav_container">
+          <nav>
+            <ul>
+              <a id="inicio" href="#">
+                <li>Inicio</li>
+              </a>
+            </ul>
+            <ul>
+              <a href="../index.html#section_tres">
+                <li>Sobre nós</li>
+              </a>
+            </ul>
+            <ul>
+              <a href="#">
+                <li>Agenda</li>
+              </a>
+            </ul>
+          </nav>
+        </div>
+      </div>
+    </header>
+    <!-- Header antigo -->
+    <!-- <header>
       <img src="logo.svg" alt="logo sane" />
       <div class="logo"><span></span></div>
 
@@ -21,7 +48,7 @@
       </nav>
 
       <button class="menu" onclick="abrirMenu()">☰</button>
-    </header>
+    </header> -->
 
     <div class="container">
       <aside class="sidebar" id="sidebar">
@@ -29,7 +56,7 @@
         <a href="#agenda">▦ Agenda</a>
         <a href="#">♧ Pacientes</a>
         <a href="#">▤ Relatórios</a>
-        <a href="#">↪ Sair</a>
+        <a href="../index.html">↪ Sair</a>
       </aside>
 
       <main>
@@ -37,7 +64,7 @@
         <h1>Área Médica</h1>
 
         <section class="boas-vindas">
-          <h2>Bem-Vindo(a) Do Paciente!</h2>
+          <h2>Bem-Vindo(a) Paciente!</h2>
           <p>Acompanhe sua rotina e seus atendimentos.</p>
         </section>
 
@@ -107,5 +134,7 @@
     <script>
       new window.VLibras.Widget("https://vlibras.gov.br/app");
     </script>
+
+    <script src="../javascript/index.js"></script>
   </body>
 </html>
